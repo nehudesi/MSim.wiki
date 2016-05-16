@@ -1,9 +1,8 @@
 # Installing Packages
 
-Below are the packages needed in windows OS before starting MSim.
-1. Python 2.7
-2. Nummpy
-3. 
+Below are the packages needed in windows OS before starting MSim.   
+1. Python 2.7   
+2. Nummpy   
 
 
 ## Recommended IDE
