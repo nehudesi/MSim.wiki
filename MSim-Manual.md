@@ -9,3 +9,5 @@ Below are the packages needed in windows OS before starting MSim.
 Althoug IDLE is default IDE which comes with python, PyCharm is very good which is free with its community version.
 https://www.jetbrains.com/pycharm/ 
 
+## Version Control System
+Download GIT from https://git-scm.com/
