@@ -1,9 +1,21 @@
 # Installing Packages
 
 Below are the packages needed in windows OS before starting MSim.   
-1. Python 2.7   
+1. Python 2.7
+
+Install 2.7.XX version python from www.python.org. 
+Don't forget to set path into PATH environment of windows.
+ 
 2. Nummpy    
 3. Cython 
+4. Pandas
+5. dateutils
+6. matplotlibs
+   http://matplotlib.org/users/installing.html 
+7. freetype
+   http://matplotlib.org/glossary/index.html#term-freetype
+8. PNG
+9. MinGW
 
 ## Recommended IDE
 Althoug IDLE is default IDE which comes with python, PyCharm is very good which is free with its community version.
