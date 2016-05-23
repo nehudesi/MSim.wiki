@@ -2,9 +2,9 @@
 
 Below are the packages needed in windows OS before starting MSim.   
 1. Python 2.7   
-2. Nummpy
+2. Nummpy 
 3. Cygwin   
-
+4. Cython
 
 ## Recommended IDE
 Althoug IDLE is default IDE which comes with python, PyCharm is very good which is free with its community version.
