@@ -2,7 +2,8 @@
 
 Below are the packages needed in windows OS before starting MSim.   
 1. Python 2.7   
-2. Nummpy   
+2. Nummpy
+3. Cygwin   
 
 
 ## Recommended IDE
@@ -17,3 +18,4 @@ Microsoft Windows [Version 6.1.7601]
 Copyright (c) 2009 Microsoft Corporation.  All rights reserved.
 C:\Users\ProjectMSim>git config --global user.name "Chintan Patel"
 C:\Users\ProjectMSim>git config --global user.email chintanlike@gmail.com
+
