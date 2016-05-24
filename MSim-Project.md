@@ -1,3 +1,5 @@
+# Getting Started
+  http://wiki.quantsoftware.org/index.php?title=QuantSoftware_ToolKit
 # Installing Packages
 
 Below are the packages needed in windows OS before starting MSim.   
