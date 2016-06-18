@@ -16,8 +16,7 @@ Don't forget to set path into PATH environment of windows.
    http://matplotlib.org/users/installing.html 
 7. freetype
    http://matplotlib.org/glossary/index.html#term-freetype
-8. PNG
-9. MinGW
+7. cvx library http://abel.ee.ucla.edu/src/Win32-binaries/
 
 ## Recommended IDE
 Althoug IDLE is default IDE which comes with python, PyCharm is very good which is free with its community version.
